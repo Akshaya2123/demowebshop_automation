@@ -1,0 +1,17 @@
+
+{
+    "validRegistration": {
+        "gender": "Male",
+        "firstName": "Test",
+        "lastName": "User",
+        "email": "testuser@example.com",
+        "password": "Test@123"
+    },
+    "invalidRegistration": {
+        "firstName": "",
+        "lastName": "",
+        "email": "invalidemail",
+        "password": "123",
+        "confirmPassword": "456"
+    }
+}

@@ -1,0 +1,21 @@
+
+{
+  "name": "demowebshop_automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation framework for Tricentis Demo Web Shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.0.0"
+  },
+  "type": "commonjs"
+}

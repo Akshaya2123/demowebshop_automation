@@ -1,0 +1,18 @@
+
+{
+    "searchProducts": {
+        "validProduct": "computer",
+        "anotherProduct": "book",
+        "invalidProduct": "xyzproduct123"
+    },
+    "productNames": {
+        "computer": "Build your own computer",
+        "giftCard": "Virtual Gift Card",
+        "book": "Fiction"
+    },
+    "productQuantity": {
+        "validQuantity": "2",
+        "minimumQuantity": "1",
+        "invalidQuantity": "0"
+    }
+}

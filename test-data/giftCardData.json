@@ -1,0 +1,19 @@
+
+{
+    "validGiftCard": {
+        "recipientName": "John",
+        "recipientEmail": "john@example.com",
+        "senderName": "Test User",
+        "senderEmail": "testuser@example.com",
+        "message": "Happy Birthday!",
+        "quantity": "1"
+    },
+    "invalidGiftCard": {
+        "recipientName": "",
+        "recipientEmail": "invalidemail",
+        "senderName": "",
+        "senderEmail": "invalidemail",
+        "message": "",
+        "quantity": "0"
+    }
+}

@@ -1,0 +1,22 @@
+
+{
+    "billingAddress": {
+        "firstName": "Test",
+        "lastName": "User",
+        "email": "testuser@example.com",
+        "country": "India",
+        "city": "Chennai",
+        "address": "123 Test Street",
+        "zipCode": "600001",
+        "phone": "9876543210"
+    },
+    "shippingAddress": {
+        "firstName": "Test",
+        "lastName": "User",
+        "country": "India",
+        "city": "Chennai",
+        "address": "123 Test Street",
+        "zipCode": "600001",
+        "phone": "9876543210"
+    }
+}
